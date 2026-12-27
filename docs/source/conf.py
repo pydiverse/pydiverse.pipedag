@@ -6,7 +6,7 @@
 # For the full list of built-in configuration values, see the documentation:
 # https://www.sphinx-doc.org/en/master/usage/configuration.html
 import datetime
-import importlib.metadata
+import importlib
 import inspect
 import os
 import sys
@@ -28,7 +28,7 @@ project = "pydiverse.pipedag"
 copyright = f"{datetime.date.today().year}, QuantCo, Inc"
 author = "QuantCo, Inc."
 
-release = importlib.metadata.version("pydiverse.pipedag")
+release = _mod.__version__
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
