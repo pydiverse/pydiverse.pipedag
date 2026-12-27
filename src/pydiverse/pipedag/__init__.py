@@ -17,6 +17,8 @@
 # - Backends
 
 # isort: skip_file
+from importlib.metadata import version as _version
+
 from .container import (
     Blob,
     ExternalTableReference,
@@ -47,6 +49,8 @@ from .core import (
     Flow,
 )
 from . import backend
+
+__version__ = _version("pydiverse-pipedag")
 
 __all__ = [
     "Flow",
